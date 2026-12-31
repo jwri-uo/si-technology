@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>解析事例｜株式会社エスアイテック</title>
+<meta name="description" content="理想化陽解法FEMによる解析事例。溶接変形・残留応力、スポット溶接、高温割れ、摩擦攪拌接合、金属積層造形、熱切断、クリープ、船体の強度、デジタルツインなど。">
+<link rel="canonical" href="https://jwri-uo.github.io/si-technology/analysis.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="株式会社エスアイテック">
+<meta property="og:title" content="解析事例｜株式会社エスアイテック">
+<meta property="og:description" content="理想化陽解法FEMによる解析事例。溶接変形・残留応力、スポット溶接、高温割れ、摩擦攪拌接合、金属積層造形、熱切断、クリープ、船体の強度、デジタルツインなど。">
+<meta property="og:url" content="https://jwri-uo.github.io/si-technology/analysis.html">
+<meta property="og:image" content="https://jwri-uo.github.io/si-technology/img/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="head">
+<div class="wrap head__in">
+<a class="head__name" href="index.html">株式会社エスアイテック</a>
+<p class="head__sub">理想化陽解法FEMによる超高速熱弾塑性解析</p>
+</div>
+<nav class="nav" aria-label="メニュー"><ul class="wrap">
+<li><a href="index.html">ホーム</a></li>
+<li><a href="technology.html">技術</a></li>
+<li><a href="analysis.html" aria-current="page">解析事例</a></li>
+<li><a href="company.html">会社概要</a></li>
+<li><a href="contact.html">お問い合わせ</a></li>
+</ul></nav>
+</header>
+
+<main>
+<div class="title"><div class="wrap">
+<p class="path"><a href="index.html">ホーム</a> &gt; 解析事例</p>
+<h1>解析事例</h1>
+</div></div>
+
+<div class="wrap body">
+<div class="sec">
+<p>理想化陽解法FEMを用いることで、さまざまな溶接の解析が可能になります。その解析事例の一例を紹介します。ここに載せている事例は、代表取締役の柴原と取締役の生島が、大学の研究室で行ってきた研究の成果です。</p>
+<table class="tbl toc">
+<tr><th scope="row">溶接・接合</th><td><ul class="links"><li><a href="#weld">溶接変形・残留応力</a></li><li><a href="#spot">スポット溶接</a></li><li><a href="#crack">高温割れ</a></li><li><a href="#fsw-particle">摩擦攪拌接合(粒子法)</a></li><li><a href="#fsw-euler">摩擦攪拌接合(Euler法)</a></li><li><a href="#transformation">変態塑性</a></li></ul></td></tr>
+<tr><th scope="row">加熱・加工・造形</th><td><ul class="links"><li><a href="#am">金属積層造形</a></li><li><a href="#gas">ガス加熱・ひずみ取り</a></li><li><a href="#ai">AI線状加熱</a></li><li><a href="#cut">熱切断</a></li><li><a href="#shear">せん断加工</a></li><li><a href="#press">プレス成形</a></li></ul></td></tr>
+<tr><th scope="row">強度・寿命</th><td><ul class="links"><li><a href="#damage">損傷破壊・延性き裂</a></li><li><a href="#creep">クリープ</a></li><li><a href="#hull">船体の強度</a></li></ul></td></tr>
+<tr><th scope="row">解析の手法</th><td><ul class="links"><li><a href="#meshless">メッシュレス法</a></li><li><a href="#twin">デジタルツイン</a></li></ul></td></tr>
+</table>
+</div>
+
+<div class="sec">
+<h2 class="h2">溶接・接合</h2>
+<section class="case" id="weld">
+<h3>溶接変形・残留応力解析(高速・大規模解析)</h3>
+<p>理想化陽解法FEMを用いると超高速な解析が可能となるので、例えば100万要素50パスといった大規模熱弾塑性解析を1日程度で行うことができます。</p>
+<p>200パス以上の多パス溶接、多層溶接、肉盛り補修溶接など、他のソルバーでは実行できない規模の解析に威力を発揮します。</p>
+<div class="figs figs--1">
+<figure class="fig"><a href="img/fig-weld-1.jpg"><img src="img/fig-weld-1.jpg" alt="" width="1600" height="520" loading="lazy"></a><figcaption>多層溶接の全パス3次元解析。左は残留応力の実験結果との比較、右は幅方向応力の分布。1,125,360節点、108パス</figcaption></figure>
+</div>
+</section>
+
+<section class="case" id="spot">
+<h3>高速スポット溶接プロセス解析(ナゲット径評価、変形・残留応力評価)</h3>
+<div class="side">
+<div>
+<p>スポット溶接の適正施工条件(電流値、通電時間など)を検討する際には、電流場、温度場、変形場の3者を連成させて解析する必要があります。その計算には非常に長い時間がかかりますが、理想化陽解法FEMを用いることで、短時間のうちに解析することを可能にしました。</p>
+<p>これにより、100点以上のスポット溶接における、ギャップ量や適正施工条件の算出が可能となりました。さらに、AI技術を併用することで、100点以上のスポットの溶接順序の最適化や、適正施工条件の算出などに役立てることができます。</p>
+</div>
+<figure class="fig"><a href="img/fig-spot-2.jpg"><img src="img/fig-spot-2.jpg" alt="" width="1280" height="869" loading="lazy"></a><figcaption>打角ずれが、ナゲットと適正施工範囲に及ぼす影響</figcaption></figure>
+</div>
+</section>
+
+<section class="case" id="crack">
+<h3>高温割れ解析(実機構造体)</h3>
+<p>理想化陽解法FEMに「BTR塑性ひずみ増分」を用いた高温割れ解析法を適用することで、実機規模の大規模構造における溶接高温割れ解析を実現しました。「BTR塑性ひずみ増分」は、独自に提案している割れ評価指標で、多くの論文を発表しています。</p>
+<p>AI技術との併用により、高温割れが発生しない溶接条件を算出することもでき、多くの産業分野で使用されています。さらに、次の解析手法に発展させ、冶金学、力学の両面から割れ発生メカニズムの解明に役立てています。</p>
+<ul>
+<li>力学および冶金学的因子を考慮した溶接高温割れ解析</li>
+<li>柱状晶凝固成長簡易解析手法を用いた溶接凝固割れ解析</li>
+</ul>
+<div class="figs">
+<figure class="fig"><a href="img/fig-crack-1.jpg"><img src="img/fig-crack-1.jpg" alt="" width="768" height="577" loading="lazy"></a><figcaption>高温割れの発生モデルと、割れの危険度を示すハザードマップ</figcaption></figure>
+<figure class="fig"><a href="img/fig-crack-2.jpg"><img src="img/fig-crack-2.jpg" alt="" width="1280" height="440" loading="lazy"></a><figcaption>柱状晶の凝固成長の解析。左は溶接速度300 mm/min、右は1200 mm/min</figcaption></figure>
+</div>
+</section>
+
+<section class="case" id="fsw-particle">
+<h3>粒子法を用いたFSW解析</h3>
+<div class="side">
+<div>
+<p>摩擦攪拌接合(FSW：Friction Stir Welding)は、溶接が不可能な異材間接合(鉄とアルミなど)が可能な次世代の接合技術です。その解析は、母材の流動状態を正確に解く必要があるため、非常に難しいものとなります。</p>
+<p>本解析では、流動状態の解析を得意とする粒子法を用いることで、FSW時の温度分布や流動現象などを解析することができます。また、FEMと連成させて解析することで、ツールに発生する応力についても解析することができます。</p>
+</div>
+<figure class="fig"><a href="img/fig-fsw-2.jpg"><img src="img/fig-fsw-2.jpg" alt="" width="1280" height="865" loading="lazy"></a><figcaption>ツールの形状と回転速度が、ツールの摩耗量に及ぼす影響</figcaption></figure>
+</div>
+</section>
+
+<section class="case" id="fsw-euler">
+<h3>高速Euler法を用いたFSW解析</h3>
+<p>粒子法のみでは、溶接時の過渡応力状態および残留応力状態を計算することは困難です。そこで、理想化陽解法FEMの高速計算技術をもとに、オイラー法(Euler法)を導入した新しい解析手法を開発し、FSWの解析に適用しています。この解析手法は、ピアッシング接合(SPR：Self-Piercing Riveting)や、溶接時の溶融池形状などの解析にも適用を進めています。</p>
+<div class="figs">
+<figure class="fig"><a href="img/fig-fsw-3.jpg"><img src="img/fig-fsw-3.jpg" alt="" width="1280" height="962" loading="lazy"></a><figcaption>接合速度と、相当塑性ひずみの分布</figcaption></figure>
+<figure class="fig"><a href="img/fig-fsw-4.jpg"><img src="img/fig-fsw-4.jpg" alt="" width="1280" height="961" loading="lazy"></a><figcaption>接合速度と、バリの発生量</figcaption></figure>
+</div>
+</section>
+
+<section class="case" id="transformation">
+<h3>変態塑性を考慮した溶接変形・残留応力解析</h3>
+<div class="side">
+<div>
+<p>金属材料の種類によっては、変態塑性が溶接残留応力などに及ぼす影響を無視できない場合があります。理想化陽解法FEMでは、変態膨張のみならず、変態塑性を詳細にモデル化した解析が可能です。</p>
+</div>
+<figure class="fig"><a href="img/fig-trans-1.jpg"><img src="img/fig-trans-1.jpg" alt="" width="1280" height="802" loading="lazy"></a><figcaption>変態塑性を考慮した場合と、考慮しない場合の残留応力の比較</figcaption></figure>
+</div>
+</section>
+</div>
+
+<div class="sec">
+<h2 class="h2">加熱・加工・造形</h2>
+<section class="case" id="am">
+<h3>3D金属積層造形解析(高速・大規模解析)</h3>
+<div class="side">
+<div>
+<p>3D金属積層造形、いわゆる金属3Dプリンターには、パウダーベッド方式(PBF：Powder Bed Fusion)やレーザメタルデポジション方式(LMD：Laser Metal Deposition)など、様々な積層方式があります。</p>
+<p>本解析手法では、理想化陽解法の超高速性を用いることで、レーザによる各パス積層時の変形や残留応力について検討することができます。さらに、AIと併用することで、応力や変形を低減する積層方法についても検討することができます。</p>
+</div>
+<figure class="fig"><a href="img/fig-am-2.jpg"><img src="img/fig-am-2.jpg" alt="" width="1280" height="884" loading="lazy"></a><figcaption>解析手法の妥当性の検証と、積層順序が変形・応力に及ぼす影響</figcaption></figure>
+</div>
+</section>
+
+<section class="case" id="gas">
+<h3>ガス加熱・ひずみ取り解析</h3>
+<div class="side">
+<div>
+<p>ガス加熱による線状加熱時の熱変形や、ひずみ取りによる熱変形は、非線形現象が複雑に絡みあい、実機における変形結果とシミュレーション結果とを一致させることはかなり難しい問題です。現象が最高到達温度の影響を大きく受けるため、非常に細かい要素分割を必要とするからです。</p>
+<p>本解析手法では、理想化陽解法FEMを用いることで、非常に細かい要素分割まで計算することができるため、高精度な変形解析を実現しています。</p>
+</div>
+<figure class="fig"><a href="img/fig-heat-1.jpg"><img src="img/fig-heat-1.jpg" alt="" width="1280" height="961" loading="lazy"></a><figcaption>熱源の形状パラメータが、横収縮と角変形に及ぼす影響</figcaption></figure>
+</div>
+</section>
+
+<section class="case" id="ai">
+<h3>AI線状加熱による任意形状作成、ひずみ取り解析</h3>
+<p>「AI線状加熱」システムを用いることで、板を任意形状に曲げるための加熱線を算出することができます。また、この方法を用いることで、曲がった板をフラットにするための加熱線を得ることもできます。</p>
+<div class="figs">
+<figure class="fig"><a href="img/fig-ai-2.jpg"><img src="img/fig-ai-2.jpg" alt="" width="1280" height="960" loading="lazy"></a><figcaption>複雑な任意形状の成形。目的形状、加熱方案、作成形状とその差分</figcaption></figure>
+<figure class="fig"><a href="img/fig-heat-2.jpg"><img src="img/fig-heat-2.jpg" alt="" width="1280" height="627" loading="lazy"></a><figcaption>ひずみ取りへの応用。初期形状と加熱方案、解析による変形</figcaption></figure>
+</div>
+</section>
+
+<section class="case" id="cut">
+<h3>ガス・レーザ・プラズマ切断時の変形・残留応力解析</h3>
+<p>ガス・レーザ・プラズマなどの熱切断では、カーフ形状に沿う形で溶融部が吹き飛ばされます。本解析手法は、そのメカニズムを組み込んだものです。各種切断時における変形や残留応力などを解析することができます。</p>
+<div class="figs">
+<figure class="fig"><a href="img/fig-cut-2.jpg"><img src="img/fig-cut-2.jpg" alt="" width="1280" height="960" loading="lazy"></a><figcaption>切断中の温度と応力の分布、実験結果との比較</figcaption></figure>
+<figure class="fig"><a href="img/fig-cut-1.jpg"><img src="img/fig-cut-1.jpg" alt="" width="1280" height="962" loading="lazy"></a><figcaption>切断順序の検討</figcaption></figure>
+</div>
+</section>
+
+<section class="case" id="shear">
+<h3>3Dせん断加工(打抜き加工)解析</h3>
+<p>せん断加工では、クリアランスや材料強度、打ち抜き形状の影響によって、せん断面に「だれ」や「バリ」が出ることがあり、問題となっています。この解析法では、「だれ」や「バリ」を最小にする工具形状や加工条件について検討することができます。また、金型に発生する応力やひずみについても検討することができるため、金型に対するダメージを最小化することも可能です。陰解法と同程度の精度を保持しつつ、超高速に解析することができます。</p>
+</section>
+
+<section class="case" id="press">
+<h3>プレス成形(塑性加工)解析</h3>
+<p>絞り加工や曲げ加工などで「しわ」や「割れ」が発生するか、スプリングバックがどの程度になるのかなどについて、金型を作る前に検討することができます。板材に残る残留応力の影響や、金型に発生する応力やひずみについても検討することができます。冷間プレスのほか、相変態解析と連成させることで、熱間プレスを解析することもできます。</p>
+</section>
+</div>
+
+<div class="sec">
+<h2 class="h2">強度・寿命</h2>
+<section class="case" id="damage">
+<h3>損傷破壊力学モデル・延性き裂進展モデル解析</h3>
+<div class="side">
+<div>
+<p>鋼材の破壊形態が延性から脆性に切り変わるとき、構造物は急激に耐破壊性能を失うため、極めて注意が必要です。その破壊挙動の解析に用いることができるのが、損傷破壊力学モデル(Gursonモデルなど)や延性き裂進展モデルです。これらを理想化陽解法FEMに導入することで、実機規模のき裂発生・進展解析が可能となります。</p>
+<ul>
+<li>カップ＆コーンの解析</li>
+<li>延性き裂から脆性き裂へのシフト現象の解析</li>
+<li>スポット溶接の界面破断・プラグ破断のき裂進展解析(強度解析)</li>
+</ul>
+</div>
+<figure class="fig"><a href="img/fig-damage-1.jpg"><img src="img/fig-damage-1.jpg" alt="" width="450" height="309" loading="lazy"></a><figcaption>スポット溶接部のプラグ破断。中央断面の相当応力の分布</figcaption></figure>
+</div>
+</section>
+
+<section class="case" id="creep">
+<h3>高速熱弾塑性クリープ解析</h3>
+<p>金属材料を高温にさらし続けると、応力が緩和するとともに大きなクリープ変形が発生します。理想化陽解法FEMを用いた高速熱弾塑性クリープ解析では、配管溶接部のみならず、実機規模の大規模配管の解析が可能となります。</p>
+<div class="figs">
+<figure class="fig"><a href="img/fig-creep-2.jpg"><img src="img/fig-creep-2.jpg" alt="" width="1280" height="962" loading="lazy"></a><figcaption>パイプ溶接構造物の応力緩和。相当応力の分布</figcaption></figure>
+<figure class="fig"><a href="img/fig-creep-1.jpg"><img src="img/fig-creep-1.jpg" alt="" width="768" height="577" loading="lazy"></a><figcaption>全長200mの配管の解析モデル。10年間で生じるクリープひずみを解析</figcaption></figure>
+</div>
+</section>
+
+<section class="case" id="hull">
+<h3>船体曲げねじり強度解析</h3>
+<div class="side">
+<div>
+<p>理想化陽解法FEMが得意とする大規模・高速解析機能、非線形解析機能により、次の解析が可能になるため、船体構造の詳細な最終強度解析ができます。</p>
+<ul>
+<li>溶接部の詳細な3D残留応力を考慮した弾塑性解析</li>
+<li>座屈強度解析</li>
+<li>接触解析</li>
+</ul>
+</div>
+<figure class="fig"><a href="img/fig-hull-2.jpg"><img src="img/fig-hull-2.jpg" alt="" width="768" height="531" loading="lazy"></a><figcaption>船体縦曲げ強度の、実験結果と解析結果の比較</figcaption></figure>
+</div>
+</section>
+</div>
+
+<div class="sec">
+<h2 class="h2">解析の手法</h2>
+<section class="case" id="meshless">
+<h3>メッシュレス法を用いた熱伝導解析、熱弾塑性解析</h3>
+<p>FEMを用いた解析では要素分割を必要とするため、3Dの複雑な構造では要素分割が困難を極める場合があります。その際に役に立つのが、要素分割を必要とせず、節点単位での解析を可能とするメッシュレス法です。MLPG法(Meshless Local Petrov-Galerkin method)を採用しています。</p>
+</section>
+
+<section class="case" id="twin">
+<h3>デジタルツイン解析</h3>
+<div class="side">
+<div>
+<p>解析のみでは予測にとどまりますが、デジタルツインを用いると、センサーにより得られた測定結果と解析結果を同化して、より実現象に近いシミュレーションが可能となります。理想化陽解法FEMの高速解析特性を活用することにより、初めてVirtualな空間とRealな空間を同化することができる画期的な手法です。</p>
+</div>
+<figure class="fig"><a href="img/fig-twin-2.jpg"><img src="img/fig-twin-2.jpg" alt="" width="1280" height="963" loading="lazy"></a><figcaption>溶接配管継手のクリープ損傷デジタルツインシステム</figcaption></figure>
+</div>
+</section>
+</div>
+</div>
+</main>
+
+<footer class="foot"><div class="wrap">
+<p><b>株式会社エスアイテック</b>大阪府大阪市北区梅田1丁目1-3 大阪駅前第3ビル29階1-1-1号室</p>
+<ul>
+<li><a href="index.html">ホーム</a></li>
+<li><a href="technology.html">技術</a></li>
+<li><a href="analysis.html">解析事例</a></li>
+<li><a href="company.html">会社概要</a></li>
+<li><a href="contact.html">お問い合わせ</a></li>
+</ul>
+<small>&copy; 株式会社エスアイテック</small>
+</div></footer>
+
+</body>
+</html>

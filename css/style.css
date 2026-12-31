@@ -1,0 +1,171 @@
+/* 株式会社エスアイテックのHP 全ページ共通の見た目 */
+
+:root {
+  --navy: #14305f;    /* メニューの帯、見出し */
+  --ink: #1f2a37;     /* 本文 */
+  --sub: #55637a;     /* 補足の文字 */
+  --line: #cdd8e5;    /* 罫線、枠 */
+  --ground: #f2f5f9;  /* 薄い地 */
+  --link: #1757b8;    /* リンク */
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--ink); background: #fff; font: 16px/1.85 "BIZ UDPGothic", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic Medium", "Yu Gothic", Meiryo, sans-serif; }
+img { max-width: 100%; height: auto; vertical-align: top; }
+a { color: var(--link); text-underline-offset: .2em; }
+a:hover { color: #0c3d8a; }
+a:focus-visible { outline: 3px solid #ffb02e; outline-offset: 2px; }
+p { margin: 0 0 1em; }
+sup { font-size: .7em; line-height: 0; }
+h1, h2, h3 { margin: 0; line-height: 1.5; font-weight: 700; }
+.wrap { width: min(1080px, 100% - 40px); margin: 0 auto; }
+.nb { white-space: nowrap; }
+
+/* 上の社名とメニュー */
+.head__in { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 20px; padding: 20px 0 16px; }
+.head__name { color: var(--navy); font-size: 26px; font-weight: 700; line-height: 1.4; text-decoration: none; }
+.head__sub { margin: 0; color: var(--sub); font-size: 14px; line-height: 1.5; }
+.nav { background: var(--navy); }
+.nav ul { display: flex; padding: 0; list-style: none; }
+.nav li { flex: 1; border-left: 1px solid rgba(255, 255, 255, .22); }
+.nav li:last-child { border-right: 1px solid rgba(255, 255, 255, .22); }
+.nav a { display: block; padding: 13px 4px; color: #fff; font-size: 15px; line-height: 1.6; text-align: center; text-decoration: none; white-space: nowrap; }
+.nav a:hover { background: #21457f; }
+.nav a[aria-current] { background: #fff; color: var(--navy); font-weight: 700; }
+.nav a:focus-visible { outline-offset: -4px; }
+
+/* トップページ */
+.top { display: grid; grid-template-columns: 4fr 5fr; grid-template-rows: auto 1fr; column-gap: 36px; padding: 44px 0 40px; }
+.top__ttl { align-self: end; color: var(--navy); font-size: 32px; line-height: 1.55; }
+.top__pic { grid-column: 2; grid-row: 1 / 3; align-self: center; }
+.top__txt { padding-top: 18px; }
+.top__txt p:last-child { margin: 0; }
+.block { padding: 40px 0 44px; }
+.block--g { background: var(--ground); }
+.h2 { margin-bottom: 20px; padding-bottom: 8px; border-bottom: 2px solid var(--navy); color: var(--navy); font-size: 22px; }
+.block .lead { margin-bottom: 22px; }
+
+/* 適用分野 */
+.fields { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin: 0; padding: 0; list-style: none; }
+.fields img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 1px solid var(--line); background: #fff; }
+.fields span { display: block; margin-top: 6px; font-size: 15px; line-height: 1.5; text-align: center; }
+
+/* 解析事例（トップページの6件） */
+.cases { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 24px; margin: 0; padding: 0; list-style: none; }
+.cases a { display: block; color: inherit; text-decoration: none; }
+.cases img { display: block; width: 100%; aspect-ratio: 17 / 10; object-fit: cover; border: 1px solid var(--line); background: #fff; }
+.cases b { display: block; margin-top: 10px; color: var(--link); font-size: 17px; line-height: 1.5; text-decoration: underline; text-underline-offset: .2em; }
+.cases span { display: block; margin-top: 4px; font-size: 15px; line-height: 1.7; }
+.cases a:hover img { border-color: var(--link); }
+.others { margin: 30px 0 0; }
+.others b { display: block; font-size: 16px; }
+.links { display: flex; flex-wrap: wrap; gap: 2px 26px; margin: 4px 0 0; padding: 0; list-style: none; }
+
+/* お知らせと会社概要 */
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
+.news { margin: 0; }
+.news div { display: grid; grid-template-columns: 9.6em 1fr; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.news div:first-child { padding-top: 0; }
+.news dt { color: var(--sub); }
+.news dd { margin: 0; }
+
+/* 表 */
+.tbl { width: 100%; border-collapse: collapse; }
+.tbl th, .tbl td { padding: 13px 14px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+.tbl th { width: 11em; background: var(--ground); font-weight: 700; white-space: nowrap; }
+.tbl td { overflow-wrap: anywhere; }
+.tbl td p:last-child { margin: 0; }
+.two .tbl th { width: 7em; }
+.two .tbl th, .two .tbl td { padding: 9px 12px; font-size: 15px; }
+
+/* 下のページの題 */
+.title { border-bottom: 1px solid var(--line); background: var(--ground); }
+.title .wrap { padding: 26px 0 24px; }
+.title h1 { color: var(--navy); font-size: 28px; }
+.path { margin: 0 0 2px; color: var(--sub); font-size: 13px; }
+.body { padding: 36px 0 60px; }
+.sec + .sec { margin-top: 48px; }
+.sec p, .sec li { max-width: 60em; }
+
+/* 図と文を並べる */
+.side { display: grid; grid-template-columns: 1fr 1fr; gap: 0 36px; align-items: start; }
+.side p:last-child, .side ul:last-child { margin-bottom: 0; }
+.fig { margin: 0; }
+.fig img { display: block; border: 1px solid var(--line); }
+.fig a { display: block; width: fit-content; max-width: 100%; }
+.fig figcaption { margin-top: 8px; color: var(--sub); font-size: 14px; line-height: 1.65; }
+.figs { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 36px; align-items: start; margin-top: 20px; }
+.figs--1 { grid-template-columns: 1fr; }
+
+/* 技術の利点 */
+.merit { margin: 0 0 28px; border-top: 1px solid var(--line); }
+.merit div { display: grid; grid-template-columns: 15em 1fr; gap: 0 20px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.merit dt { font-weight: 700; }
+.merit dd { margin: 0; }
+.kinds { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 24px; margin: 0; padding: 0 0 0 1.3em; }
+
+/* 解析事例のページ */
+.toc th { width: 10em; }
+.toc .links { margin: 0; }
+.case { padding: 30px 0 34px; border-bottom: 1px solid var(--line); scroll-margin-top: 10px; }
+.case:last-child { padding-bottom: 0; border-bottom: 0; }
+.case h3 { margin-bottom: 12px; font-size: 19px; }
+.case ul { margin: 0 0 1em; padding-left: 1.3em; }
+.sec > .h2 { margin-bottom: 0; }
+.sec > .h2 + p, .sec > .h2 + .side, .sec > .h2 + .merit, .sec > .h2 + .kinds, .sec > .h2 + .tbl { margin-top: 20px; }
+
+/* 下の社名と住所 */
+.foot { padding: 30px 0 26px; background: var(--navy); color: #fff; font-size: 14px; line-height: 1.8; }
+.foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 40px; }
+.foot b { display: block; font-size: 17px; }
+.foot p { margin: 0; }
+.foot ul { display: flex; flex-wrap: wrap; gap: 2px 22px; margin: 0; padding: 0; list-style: none; }
+.foot a { color: #fff; }
+.foot small { flex-basis: 100%; padding-top: 12px; border-top: 1px solid rgba(255, 255, 255, .25); font-size: 13px; }
+
+/* タブレット */
+@media (max-width: 900px) {
+  .top { grid-template-columns: 1fr; grid-template-rows: none; padding: 28px 0 32px; }
+  .top__ttl { font-size: 27px; }
+  .top__pic { grid-column: 1; grid-row: auto; justify-self: center; width: min(560px, 100%); margin-top: 14px; }
+  .fields { grid-template-columns: repeat(3, 1fr); }
+  .cases { grid-template-columns: 1fr 1fr; }
+  .two, .side { grid-template-columns: 1fr; }
+  .two > * + * { margin-top: 36px; }
+  .side > * + * { margin-top: 20px; }
+}
+
+/* スマホ */
+@media (max-width: 600px) {
+  .wrap { width: calc(100% - 32px); }
+  .head__in { padding: 14px 0 12px; }
+  .head__name { font-size: 21px; }
+  .head__sub { font-size: 12.5px; }
+  .nav .wrap { width: 100%; }
+  .nav li:first-child { border-left: 0; }
+  .nav li:last-child { border-right: 0; }
+  .nav li { flex: auto; }
+  .nav a { padding: 12px 2px; font-size: 13px; }
+  .top__ttl { font-size: 23px; }
+  .block { padding: 30px 0 34px; }
+  .h2 { font-size: 20px; }
+  .fields { grid-template-columns: 1fr 1fr; gap: 16px 12px; }
+  .cases { grid-template-columns: 1fr 1fr; gap: 22px 12px; }
+  .cases b { font-size: 15px; }
+  .cases span { font-size: 13.5px; line-height: 1.6; }
+  .links { gap: 6px 20px; }
+  .news div { grid-template-columns: 1fr; }
+  .title .wrap { padding: 18px 0 16px; }
+  .title h1 { font-size: 23px; }
+  .body { padding: 26px 0 44px; }
+  .merit div { grid-template-columns: 1fr; }
+  .figs { grid-template-columns: 1fr; }
+  .tbl th, .tbl td, .two .tbl th, .two .tbl td { padding: 10px; font-size: 15px; }
+  .tbl th, .two .tbl th { width: 6.6em; white-space: normal; }
+  .tbl--s th { width: 4.8em; }
+  .tbl--d th { width: 8.8em; white-space: nowrap; }
+  .toc tr, .toc th, .toc td { display: block; width: 100%; }
+  .toc th { border-bottom: 0; }
+  .toc tr + tr th { border-top: 0; }
+}
