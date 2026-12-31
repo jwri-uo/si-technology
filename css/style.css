@@ -23,9 +23,10 @@ h1, h2, h3 { margin: 0; line-height: 1.5; font-weight: 700; }
 .nb { white-space: nowrap; }
 
 /* 上の社名とメニュー */
-.head__in { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 20px; padding: 20px 0 16px; }
-.head__name { color: var(--navy); font-size: 26px; font-weight: 700; line-height: 1.4; text-decoration: none; }
-.head__sub { margin: 0; color: var(--sub); font-size: 14px; line-height: 1.5; }
+.head__in { position: relative; padding: 15px 0 13px 78px; }
+.head__name { display: block; width: fit-content; color: var(--navy); font-size: 26px; font-weight: 700; line-height: 1.35; text-decoration: none; }
+.head__name img { position: absolute; top: 50%; left: 0; width: 64px; height: 64px; transform: translateY(-50%); }
+.head__sub { margin: 2px 0 0; color: var(--sub); font-size: 14px; line-height: 1.5; }
 .nav { background: var(--navy); }
 .nav ul { display: flex; padding: 0; list-style: none; }
 .nav li { flex: 1; border-left: 1px solid rgba(255, 255, 255, .22); }
@@ -139,8 +140,9 @@ h1, h2, h3 { margin: 0; line-height: 1.5; font-weight: 700; }
 /* スマホ */
 @media (max-width: 600px) {
   .wrap { width: calc(100% - 32px); }
-  .head__in { padding: 14px 0 12px; }
+  .head__in { padding: 11px 0 10px 63px; }
   .head__name { font-size: 21px; }
+  .head__name img { width: 52px; height: 52px; }
   .head__sub { font-size: 12.5px; }
   .nav .wrap { width: 100%; }
   .nav li:first-child { border-left: 0; }
